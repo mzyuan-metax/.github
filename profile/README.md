@@ -154,8 +154,10 @@ AI for Science, graph learning, and genomics.
 
 ## 5. Support
 
-<img src="images/wechat.png" alt="WeChat QR code" width="180" />
-<img src="images/donate.png" alt="Donate QR code" width="180" />
+<table align="center"><tr>
+<td align="center"><img src="images/wechat.png" alt="WeChat" width="140" /><br/>WeChat</td>
+<td align="center"><img src="images/donate.png" alt="Donate" width="140" /><br/>Donate</td>
+</tr></table>
 
 ## Disclaimer
 
