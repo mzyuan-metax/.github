@@ -1,4 +1,5 @@
-# Mars HTHPCC by mzyuan
+
+# Mars HTHPCC <small><em>by mzyuan</em></small>
 
 > Open-source porting, adaptation, and performance optimization of AI frameworks,
 > operator libraries, and developer toolchains for the Mars HTHPCC platform on Mars GPU.
