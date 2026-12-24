@@ -154,9 +154,10 @@ AI for Science, graph learning, and genomics.
 
 ## 5. Support
 
-<table align="center"><tr>
-<td align="center"><img src="images/wechat.png" alt="WeChat" width="140" /><br/>WeChat</td>
+<table><tr>
 <td align="center"><img src="images/donate.png" alt="Donate" width="140" /><br/>Donate</td>
+<td></td>
+<td align="center"><img src="images/wechat.png" alt="WeChat" width="140" /><br/>WeChat</td>
 </tr></table>
 
 ## Disclaimer
