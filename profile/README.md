@@ -45,10 +45,7 @@ Online serving for LLM, VLM, and Omni workloads.
 
 | Framework | Version | Introduction |
 |---|---|---|
-| [vLLM-mars](https://github.com/mzyuan-metax/vLLM-mars) | 0.35.0 | High-throughput LLM serving engine<br>Supported versions: 0.35.0, 0.34.0, 0.32.0, 0.30.0 |
-| [sglang-mars](https://github.com/mzyuan-metax/sglang-mars) | 1.0.0 | Fast structured-generation LLM serving framework<br>Supported versions: 1.0.0, 0.5.23, 0.5.21, 0.5.14 |
 | [vllm-omni-mars](https://github.com/mzyuan-metax/vllm-omni-mars) | 0.35.0 | Multimodal / omni serving extension for vLLM<br>Supported versions: 0.35.0, 0.34.0, 0.32.0, 0.30.0 |
-| [sglang-omni-mars](https://github.com/mzyuan-metax/sglang-omni-mars) | 0.3.0 | Multistage omni / speech / TTS serving runtime for SGLang |
 
 ### 3.2 Model Toolchains & Runtimes
 
@@ -56,11 +53,13 @@ Model runtimes and toolchains for inference, translation, diffusion, and speech.
 
 | Framework | Version | Introduction |
 |---|---|---|
-| [llama.cpp-mars](https://github.com/mzyuan-metax/llama.cpp-mars) | 1.2.0.1 | Lightweight GGUF LLM inference engine, CLI, and OpenAI-compatible server<br>Supported versions: 1.2.0.1, 1.2.0 |
+| [autodock-gpu-mars](https://github.com/mzyuan-metax/autodock-gpu-mars) | -main | AutoDock-GPU on Mars HTHPCC Platform |
+| [deep-gemm-mars](https://github.com/mzyuan-metax/deep-gemm-mars) | 0.5.1 | DeepGEMM on Mars HTHPCC Platform<br>Supported versions: 0.5.1, 0.5.0 |
+| [whisperx-mars](https://github.com/mzyuan-metax/whisperx-mars) | 3.8.6 | Speech recognition with word-level timestamps and alignment |
+| [mooncake-mars](https://github.com/mzyuan-metax/mooncake-mars) | 0.3.12 | Mooncake on Mars HTHPCC Platform |
 | [ctranslate2-mars](https://github.com/mzyuan-metax/ctranslate2-mars) | 4.9.4 | Optimized inference engine for Transformer models |
 | [transformer-engine-mars](https://github.com/mzyuan-metax/transformer-engine-mars) | 2.22 | Transformer Engine Python API compatibility layer |
-| [DiffSynth-Studio-mars](https://github.com/mzyuan-metax/DiffSynth-Studio-mars) | 2.2.5 | Diffusion model inference and training framework |
-| [whisperx-mars](https://github.com/mzyuan-metax/whisperx-mars) | 3.8.6 | Speech recognition with word-level timestamps and alignment |
+| [flash-prefill-mars](https://github.com/mzyuan-metax/flash-prefill-mars) | 1.0.0 | Block-sparse prefill attention via hcTriton |
 
 ### 3.3 Training
 
@@ -68,7 +67,7 @@ Training frameworks and distributed training stacks.
 
 | Framework | Version | Introduction |
 |---|---|---|
-| *No repositories yet* | — | Reserved for upcoming training framework ports |
+| *No repositories yet* | — | Reserved for upcoming ports |
 
 ### 3.4 Frameworks
 
@@ -76,7 +75,7 @@ General-purpose deep learning frameworks.
 
 | Framework | Version | Introduction |
 |---|---|---|
-| [pytorch-mars](https://github.com/mzyuan-metax/pytorch-mars) | 2.15.0 | Core PyTorch framework port<br>Supported versions: 2.15.0, 2.13.1, 2.13.0, 2.10.0, 2.8.0, 2.6.0 |
+| [pytorch-mars](https://github.com/mzyuan-metax/pytorch-mars) | 2.15.0 | Core PyTorch framework port<br>Supported versions: 2.15.0, 2.13.1, 2.13.0, 2.10.0, 2.8.0, 2.6.0, 2.4.0, 2.0.0 |
 
 ### 3.5 Attention & Sequence Models
 
@@ -84,16 +83,15 @@ Attention kernels, linear and sparse attention, and sequence models.
 
 | Framework | Version | Introduction |
 |---|---|---|
-| [flash-attention-mars](https://github.com/mzyuan-metax/flash-attention-mars) | 2.6.3 | Fast exact attention with 4 independently packaged sub-libraries |
-| [flash-attn-3-mars](https://github.com/mzyuan-metax/flash-attn-3-mars) | 3.1.0 | FlashAttention-3 public API compatibility layer<br>Supported versions: 3.1.0, 3.0.0 |
 | [flash-attn-4-mars](https://github.com/mzyuan-metax/flash-attn-4-mars) | 0.2.0 | Standalone FlashAttention-4 kernel implementation with built-in codegen<br>Supported versions: 0.2.0, 0.1.0 |
+| [flash-attn-3-mars](https://github.com/mzyuan-metax/flash-attn-3-mars) | 3.1.0 | FlashAttention-3 public API compatibility layer<br>Supported versions: 3.1.0, 3.0.0 |
+| [flash-attention-mars](https://github.com/mzyuan-metax/flash-attention-mars) | 2.6.3 | Fast exact attention with 4 independently packaged sub-libraries |
 | [flash-linear-attention-mars](https://github.com/mzyuan-metax/flash-linear-attention-mars) | 0.5.0 | Linear attention (FLA) Python + Triton kernels |
-| [flash-prefill-mars](https://github.com/mzyuan-metax/flash-prefill-mars) | 1.0.0 | Block-sparse prefill attention via hcTriton |
-| [flash-kda-mars](https://github.com/mzyuan-metax/flash-kda-mars) | 0.0.1 | KDA fused recurrent attention operator |
-| [hstu-attn-mars](https://github.com/mzyuan-metax/hstu-attn-mars) | 1.0 | Hierarchical sequential transduction attention for generative recommendation |
 | [qwen-sparse-attn-mars](https://github.com/mzyuan-metax/qwen-sparse-attn-mars) | 1.0.1 | Sparse paged GQA attention with split-K selection |
-| [causal-conv1d-mars](https://github.com/mzyuan-metax/causal-conv1d-mars) | 1.7.0 | Causal depthwise 1D convolution (CUDA extension via cu-bridge) |
+| [hstu-attn-mars](https://github.com/mzyuan-metax/hstu-attn-mars) | 1.0 | Hierarchical sequential transduction attention for generative recommendation |
 | [mamba-ssm-mars](https://github.com/mzyuan-metax/mamba-ssm-mars) | 2.2.4 | Selective scan state-space model kernels |
+| [flash-kda-mars](https://github.com/mzyuan-metax/flash-kda-mars) | 0.0.1 | KDA fused recurrent attention operator |
+| [causal-conv1d-mars](https://github.com/mzyuan-metax/causal-conv1d-mars) | 1.7.0 | Causal depthwise 1D convolution (CUDA extension via cu-bridge) |
 
 ### 3.6 Quantization, Kernels & Operator Libraries
 
@@ -110,11 +108,11 @@ Compiler backends, kernel DSLs, memory management, and KV cache.
 
 | Framework | Version | Introduction |
 |---|---|---|
+| [lmcache-mars](https://github.com/mzyuan-metax/lmcache-mars) | 0.5.4 | LLM inference KV cache management layer |
+| [tvm-ffi-mars](https://github.com/mzyuan-metax/tvm-ffi-mars) | 0.1.11 | TVM FFI with first-class hpcc device type |
 | [tilelang-mars](https://github.com/mzyuan-metax/tilelang-mars) | 0.1.13 | TileLang DSL with hpcc codegen backend (TIR → htcc) |
 | [tileops-mars](https://github.com/mzyuan-metax/tileops-mars) | 0.1.0 | Spec-driven LLM operator library on tilelang.hpcc |
-| [tvm-ffi-mars](https://github.com/mzyuan-metax/tvm-ffi-mars) | 0.1.11 | TVM FFI with first-class hpcc device type |
 | [pynvml-mars](https://github.com/mzyuan-metax/pynvml-mars) | 13.620.70 | Clean-room Python binding for GPU management |
-| [lmcache-mars](https://github.com/mzyuan-metax/lmcache-mars) | 0.5.4 | LLM inference KV cache management layer |
 
 ### 3.8 Benchmarks
 
@@ -122,7 +120,7 @@ Sample suites and benchmark cases for validation.
 
 | Framework | Version | Introduction |
 |---|---|---|
-| [cuda-samples-mars](https://github.com/mzyuan-metax/cuda-samples-mars) | 13.2 | Official CUDA samples ported with per-case validation<br>Supported versions: 13.2, 12.8, 11.6, main |
+| *No repositories yet* | — | Reserved for upcoming ports |
 
 ### 3.9 Scientific Computing
 
@@ -140,10 +138,9 @@ AI for Science, graph learning, and genomics.
 
 | Framework | Version | Introduction |
 |---|---|---|
+| [ngia-mars](https://github.com/mzyuan-metax/ngia-mars) | -main | GPU-accelerated genomic indexing and alignment |
+| [gasal2-mars](https://github.com/mzyuan-metax/gasal2-mars) | -main | GPU-accelerated biological sequence alignment |
 | [pyg-mars](https://github.com/mzyuan-metax/pyg-mars) | 2.8.1 | PyTorch Geometric graph machine learning library |
-| [gasal2-mars](https://github.com/mzyuan-metax/gasal2-mars) | main | GPU-accelerated biological sequence alignment |
-| [ngia-mars](https://github.com/mzyuan-metax/ngia-mars) | main | GPU-accelerated genomic indexing and alignment |
-
 ## 4. Maintenance
 
 - **Specifications**: repository lifecycle, README layout, `mars/` structure, testing
