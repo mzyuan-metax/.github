@@ -112,8 +112,8 @@ General GPU operators, quantization, fusion, and communication libraries.
 
 | Framework | Version | Introduction |
 |---|---|---|
-| [hcoplib](https://github.com/mzyuan-metax/hcoplib) | 0.4.17 | Precompiled inference operator library for serving stacks |
 | [ggml-mars](https://github.com/mzyuan-metax/ggml-mars) | 1.3.0 | Tensor library with dual-macro vendor shim |
+| [hcoplib](https://github.com/mzyuan-metax/hcoplib) | 0.4.17 | Precompiled inference operator library for serving stacks |
 | [deep-ep-mars](https://github.com/mzyuan-metax/deep-ep-mars) | 1.1.0 | Expert-parallel communication for MoE inference<br>Supported versions: 1.1.0, 1.0.0 |
 | [cv-cuda-mars](https://github.com/mzyuan-metax/cv-cuda-mars) | 0.7.0-beta | GPU-accelerated computer vision operator library |
 | [flashinfer-mars](https://github.com/mzyuan-metax/flashinfer-mars) | 0.2.6 | LLM inference kernel library |
@@ -132,14 +132,15 @@ Compiler backends, kernel DSLs, memory management, and KV cache.
 
 | Framework | Version | Introduction |
 |---|---|---|
+| [tvm-ffi-mars](https://github.com/mzyuan-metax/tvm-ffi-mars) | 0.1.11 | TVM FFI with first-class hpcc device type |
 | [pynvml-mars](https://github.com/mzyuan-metax/pynvml-mars) | 13.620.70 | Clean-room Python binding for GPU management |
 | [tvm-mars](https://github.com/mzyuan-metax/tvm-mars) | 0.27.0 | TVM compiler stack with hpcc target backend<br>Supported versions: 0.27.0, 0.18.0 |
 | [llvm-mars](https://github.com/mzyuan-metax/llvm-mars) | 24.0.0-b010a18d-source | LLVM/MLIR with HPCC dialect extensions<br>Supported versions: 24.0.0-b010a18d-source, 24.0.0-b010a18d, 3.10.2.6 |
+| [mars-hpcc-sdk-patches](https://github.com/mzyuan-metax/mars-hpcc-sdk-patches) | 0.2.0 | SDK boundary fixes and module support patches for the Mars HTHPCC stack |
 | [triton-mars](https://github.com/mzyuan-metax/triton-mars) | 3.9.0 | Triton compiler with mars codegen backend<br>Supported versions: 3.9.0, 3.6.0 |
 | [flagtree-mars](https://github.com/mzyuan-metax/flagtree-mars) | 0.5.0 | FlagTree Triton compiler with mars codegen backend |
 | [mooncake-mars](https://github.com/mzyuan-metax/mooncake-mars) | 0.3.12 | KVCache disaggregation transfer engine |
 | [lmcache-mars](https://github.com/mzyuan-metax/lmcache-mars) | 0.5.4 | LLM inference KV cache management layer |
-| [tvm-ffi-mars](https://github.com/mzyuan-metax/tvm-ffi-mars) | 0.1.11 | TVM FFI with first-class hpcc device type |
 | [tilelang-mars](https://github.com/mzyuan-metax/tilelang-mars) | 0.1.13 | TileLang DSL with hpcc codegen backend (TIR → htcc) |
 | [tileops-mars](https://github.com/mzyuan-metax/tileops-mars) | 0.1.0 | Spec-driven LLM operator library on tilelang.hpcc |
 | [rmm-mars](https://github.com/mzyuan-metax/rmm-mars) | 26.12.00 | GPU memory management with platform shim layer |
