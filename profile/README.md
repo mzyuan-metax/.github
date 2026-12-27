@@ -45,8 +45,8 @@ Online serving for LLM, VLM, and Omni workloads.
 
 | Framework | Version | Introduction |
 |---|---|---|
-| [vLLM-mars](https://github.com/mzyuan-metax/vLLM-mars) | 0.35.0 | High-throughput LLM serving engine<br>Supported versions: 0.35.0, 0.34.0, 0.32.0, 0.30.0 |
 | [sglang-mars](https://github.com/mzyuan-metax/sglang-mars) | 1.0.0 | Fast structured-generation LLM serving framework<br>Supported versions: 1.0.0, 0.5.23, 0.5.21, 0.5.14 |
+| [vLLM-mars](https://github.com/mzyuan-metax/vLLM-mars) | 0.36.0 | High-throughput LLM serving engine<br>Supported versions: 0.36.0, 0.35.0, 0.34.0, 0.32.0, 0.30.0 |
 | [sglang-omni-mars](https://github.com/mzyuan-metax/sglang-omni-mars) | 0.3.0 | Multistage omni / speech / TTS serving runtime for SGLang |
 | [vllm-omni-mars](https://github.com/mzyuan-metax/vllm-omni-mars) | 0.35.0 | Multimodal / omni serving extension for vLLM<br>Supported versions: 0.35.0, 0.34.0, 0.32.0, 0.30.0 |
 
@@ -113,9 +113,10 @@ General GPU operators, quantization, fusion, and communication libraries.
 | Framework | Version | Introduction |
 |---|---|---|
 | [fast-hadamard-transform-mars](https://github.com/mzyuan-metax/fast-hadamard-transform-mars) | 1.1.0 | Fast Hadamard transform CUDA extension |
+| [deepinfer-mars](https://github.com/mzyuan-metax/deepinfer-mars) | main | TileLang kernel set and DeepSelect TopK operator |
+| [hcoplib](https://github.com/mzyuan-metax/hcoplib) | 0.4.18 | Precompiled inference operator library for serving stacks<br>Supported versions: 0.4.18, 0.4.17 |
 | [bitsandbytes-mars](https://github.com/mzyuan-metax/bitsandbytes-mars) | 0.45.2 | k-bit quantization, LLM.int8, NF4 / FP4 data types |
 | [deep-ep-mars](https://github.com/mzyuan-metax/deep-ep-mars) | 1.1.0 | Expert-parallel communication for MoE inference<br>Supported versions: 1.1.0, 1.0.0 |
-| [hcoplib](https://github.com/mzyuan-metax/hcoplib) | 0.4.18 | Precompiled inference operator library for serving stacks<br>Supported versions: 0.4.18, 0.4.17 |
 | [apex-mars](https://github.com/mzyuan-metax/apex-mars) | 0.1 | Fused optimizer and normalization extensions |
 | [transformer-engine-mars](https://github.com/mzyuan-metax/transformer-engine-mars) | 2.22 | Transformer Engine Python API compatibility layer |
 | [ggml-mars](https://github.com/mzyuan-metax/ggml-mars) | 1.3.0 | Tensor library with dual-macro vendor shim |
@@ -132,8 +133,9 @@ Compiler backends, kernel DSLs, memory management, and KV cache.
 
 | Framework | Version | Introduction |
 |---|---|---|
-| [tvm-mars](https://github.com/mzyuan-metax/tvm-mars) | 0.27.0 | TVM compiler stack with hpcc target backend<br>Supported versions: 0.27.0, 0.18.0 |
 | [mars-hpcc-sdk-patches](https://github.com/mzyuan-metax/mars-hpcc-sdk-patches) | 0.3.0 | SDK boundary fixes and module support patches for the Mars HTHPCC stack<br>Supported versions: 0.3.0, 0.2.0 |
+| [tilelang-mars](https://github.com/mzyuan-metax/tilelang-mars) | 0.1.13 | TileLang DSL with hpcc codegen backend (TIR → htcc) |
+| [tvm-mars](https://github.com/mzyuan-metax/tvm-mars) | 0.27.0 | TVM compiler stack with hpcc target backend<br>Supported versions: 0.27.0, 0.18.0 |
 | [tvm-ffi-mars](https://github.com/mzyuan-metax/tvm-ffi-mars) | 0.1.11 | TVM FFI with first-class hpcc device type |
 | [pynvml-mars](https://github.com/mzyuan-metax/pynvml-mars) | 13.620.70 | Clean-room Python binding for GPU management |
 | [llvm-mars](https://github.com/mzyuan-metax/llvm-mars) | 24.0.0-b010a18d-source | LLVM/MLIR with HPCC dialect extensions<br>Supported versions: 24.0.0-b010a18d-source, 24.0.0-b010a18d, 3.10.2.6 |
@@ -141,7 +143,6 @@ Compiler backends, kernel DSLs, memory management, and KV cache.
 | [flagtree-mars](https://github.com/mzyuan-metax/flagtree-mars) | 0.5.0 | FlagTree Triton compiler with mars codegen backend |
 | [mooncake-mars](https://github.com/mzyuan-metax/mooncake-mars) | 0.3.12 | KVCache disaggregation transfer engine |
 | [lmcache-mars](https://github.com/mzyuan-metax/lmcache-mars) | 0.5.4 | LLM inference KV cache management layer |
-| [tilelang-mars](https://github.com/mzyuan-metax/tilelang-mars) | 0.1.13 | TileLang DSL with hpcc codegen backend (TIR → htcc) |
 | [tileops-mars](https://github.com/mzyuan-metax/tileops-mars) | 0.1.0 | Spec-driven LLM operator library on tilelang.hpcc |
 | [rmm-mars](https://github.com/mzyuan-metax/rmm-mars) | 26.12.00 | GPU memory management with platform shim layer |
 
@@ -151,7 +152,7 @@ Sample suites and benchmark cases for validation.
 
 | Framework | Version | Introduction |
 |---|---|---|
-| [cuda-samples-mars](https://github.com/mzyuan-metax/cuda-samples-mars) | main | Official CUDA samples ported with per-case validation<br>Supported versions: main, 13.2, 12.9, 12.8, 11.6 |
+| [cuda-samples-mars](https://github.com/mzyuan-metax/cuda-samples-mars) | main | Official CUDA samples ported with per-case validation<br>Supported versions: main, 13.2, 12.9, 12.8, 12.1, 11.6 |
 
 ### 3.9 Scientific Computing
 
