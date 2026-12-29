@@ -56,10 +56,10 @@ Local, embedded, and specialized inference engines.
 
 | Framework | Version | Introduction |
 |---|---|---|
+| [llama.cpp-mars](https://github.com/mzyuan-metax/llama.cpp-mars) | 1.2.0 | Lightweight GGUF LLM inference engine, CLI, and OpenAI-compatible server |
 | [ollama-mars](https://github.com/mzyuan-metax/ollama-mars) | 0.40.23 | Local LLM service with zero-source-patch integration |
 | [ctranslate2-mars](https://github.com/mzyuan-metax/ctranslate2-mars) | 4.9.4 | Optimized inference engine for Transformer models |
 | [onnxruntime-mars](https://github.com/mzyuan-metax/onnxruntime-mars) | 1.12.0 | ONNX Runtime with HPCC execution provider |
-| [llama.cpp-mars](https://github.com/mzyuan-metax/llama.cpp-mars) | 1.2.0.1 | Lightweight GGUF LLM inference engine, CLI, and OpenAI-compatible server<br>Supported versions: 1.2.0.1, 1.2.0 |
 | [triton-inference-server-mars](https://github.com/mzyuan-metax/triton-inference-server-mars) | 2.77.0 | Model serving stack with KServe v2 protocol |
 | [DiffSynth-Studio-mars](https://github.com/mzyuan-metax/DiffSynth-Studio-mars) | 2.2.5 | Diffusion model inference and training framework |
 | [whisperx-mars](https://github.com/mzyuan-metax/whisperx-mars) | 3.8.6 | Speech recognition with word-level timestamps and alignment |
@@ -89,6 +89,7 @@ Attention algorithms, linear and sparse attention, and sequence models.
 
 | Framework | Version | Introduction |
 |---|---|---|
+| [flash-attention-mars](https://github.com/mzyuan-metax/flash-attention-mars) | 2.8.3-optimized | Fast exact attention with 4 independently packaged sub-libraries<br>Supported versions: 2.8.3-optimized, 2.6.3, 2.6.3-optimized |
 | [qwen-sparse-attn-mars](https://github.com/mzyuan-metax/qwen-sparse-attn-mars) | 1.0.1 | Sparse paged GQA attention with split-K selection |
 | [flash-kda-mars](https://github.com/mzyuan-metax/flash-kda-mars) | 0.0.1 | KDA fused recurrent attention operator |
 | [hstu-attn-mars](https://github.com/mzyuan-metax/hstu-attn-mars) | 1.0 | Hierarchical sequential transduction attention for generative recommendation |
@@ -97,7 +98,6 @@ Attention algorithms, linear and sparse attention, and sequence models.
 | [mamba-ssm-mars](https://github.com/mzyuan-metax/mamba-ssm-mars) | 2.2.4 | Selective scan state-space model kernels |
 | [flash-attn-4-mars](https://github.com/mzyuan-metax/flash-attn-4-mars) | 0.2.0 | Standalone FlashAttention-4 kernel implementation with built-in codegen<br>Supported versions: 0.2.0, 0.1.0 |
 | [flash-attn-3-mars](https://github.com/mzyuan-metax/flash-attn-3-mars) | 3.1.0 | FlashAttention-3 public API with native HCFLASH kernel binding<br>Supported versions: 3.1.0, 3.1.0-optimized, 3.0.0 |
-| [flash-attention-mars](https://github.com/mzyuan-metax/flash-attention-mars) | 2.8.3-optimized | Fast exact attention with 4 independently packaged sub-libraries<br>Supported versions: 2.8.3-optimized, 2.6.3, 2.6.3-optimized |
 | [flash-mla-mars](https://github.com/mzyuan-metax/flash-mla-mars) | 1.0.1 | Multi-head latent attention with paged KV cache |
 | [block-sparse-attn-mars](https://github.com/mzyuan-metax/block-sparse-attn-mars) | 0.0.2 | Block-sparse attention with deep kernel rewrites |
 | [flash-moba-mars](https://github.com/mzyuan-metax/flash-moba-mars) | 2.0.0 | Mixture-of-blocks attention for long contexts |
@@ -112,6 +112,7 @@ General GPU operators, quantization, fusion, and communication libraries.
 
 | Framework | Version | Introduction |
 |---|---|---|
+| [flashinfer-mars](https://github.com/mzyuan-metax/flashinfer-mars) | 0.2.6 | LLM inference kernel library |
 | [fast-hadamard-transform-mars](https://github.com/mzyuan-metax/fast-hadamard-transform-mars) | 1.1.0 | Fast Hadamard transform CUDA extension |
 | [deepinfer-mars](https://github.com/mzyuan-metax/deepinfer-mars) | main | TileLang kernel set and DeepSelect TopK operator |
 | [hcoplib](https://github.com/mzyuan-metax/hcoplib) | 0.4.18 | Precompiled inference operator library for serving stacks<br>Supported versions: 0.4.18, 0.4.17 |
@@ -121,7 +122,6 @@ General GPU operators, quantization, fusion, and communication libraries.
 | [transformer-engine-mars](https://github.com/mzyuan-metax/transformer-engine-mars) | 2.22 | Transformer Engine Python API compatibility layer |
 | [ggml-mars](https://github.com/mzyuan-metax/ggml-mars) | 1.3.0 | Tensor library with dual-macro vendor shim |
 | [cv-cuda-mars](https://github.com/mzyuan-metax/cv-cuda-mars) | 0.7.0-beta | GPU-accelerated computer vision operator library |
-| [flashinfer-mars](https://github.com/mzyuan-metax/flashinfer-mars) | 0.2.6 | LLM inference kernel library |
 | [spconv-mars](https://github.com/mzyuan-metax/spconv-mars) | 2.1.0 | Sparse convolution with PyTorch-primitive backend |
 | [cupy-mars](https://github.com/mzyuan-metax/cupy-mars) | 14.3.0 | GPU-accelerated NumPy/SciPy array computing<br>Supported versions: 14.3.0, 12.0.0 |
 | [deepjit-mars](https://github.com/mzyuan-metax/deepjit-mars) | 0.1.9 | JIT kernel compilation with tuned BF16 GEMM path<br>Supported versions: 0.1.9, 0.1.8, 0.1.7, 0.1.6, 0.1.5, 0.1.4, 0.1.3, 0.1.2, 0.1.1, 0.1.0 |
