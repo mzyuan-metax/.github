@@ -8,18 +8,24 @@
 
 This organization hosts community porting and optimization work that brings upstream
 open-source AI frameworks, operator libraries, and developer toolchains to the Mars
-HTHPCC platform on Mars GPU. Each repository keeps `main` aligned with the upstream
-`main` branch plus platform adaptation, while upstream tag branches maintain
-version-specific ports, fixes, and performance improvements.
+HTHPCC platform on Mars GPU. Each repository's `main` branch carries the **latest
+ported version line** — adaptation is based on the upstream framework's latest
+release/tag (a fixed upstream version), not on tracking the upstream `main` branch.
+Upstream tag branches maintain version-specific ports, fixes, and performance
+improvements; a new upstream version gets its own version branch and is also
+promoted to `main`.
 
 - **End-to-end workflow**: adaptation → functional testing → performance benchmarking →
   Mars-specific optimization → runnable demos → release.
 - **Engineering assets**: skills, development conventions, testing standards, and a
   controlled self-evolution loop are maintained in
   [mars-hpcc-agents](https://github.com/mzyuan-metax/mars-hpcc-agents).
-- **Autonomous development**: adaptation, iterative optimization, and publishing are
-  driven autonomously by DSH Agents under these conventions. All releases are
-  **community builds, not official upstream or vendor releases**.
+- **Autonomous development & orchestration**: adaptation, iterative optimization, and
+  publishing are driven autonomously by DSH Agents under these conventions, with
+  ecosystem automation and multi-bot orchestration running on **Orca** — business-line
+  bots per framework stack plus coordination and review lines, and scheduled
+  automations (upstream release radar, project inventory, summary write-back). All
+  releases are **community builds, not official upstream or vendor releases**.
 - **Dual publishing**: releases are mirrored on
   [GitHub](https://github.com/mzyuan-metax) and [Gitee](https://gitee.com/mzyuan-metax),
   with release artifacts and progress tracked in the organization's Projects.
@@ -45,7 +51,7 @@ Online serving for LLM, VLM, and Omni workloads.
 
 | Framework | Version | Introduction |
 |---|---|---|
-| [sglang-mars](https://github.com/mzyuan-metax/sglang-mars) | 1.0.0 | Fast structured-generation LLM serving framework<br>Supported versions: 1.0.0, 0.5.23, 0.5.21, 0.5.14 |
+| [sglang-mars](https://github.com/mzyuan-metax/sglang-mars) | 1.0.0.1 | Fast structured-generation LLM serving framework<br>Supported versions: 1.0.0.1, 1.0.0, 0.5.23.1, 0.5.23, 0.5.21, 0.5.14 |
 | [vLLM-mars](https://github.com/mzyuan-metax/vLLM-mars) | 0.36.0 | High-throughput LLM serving engine<br>Supported versions: 0.36.0, 0.35.0, 0.34.0, 0.32.0, 0.30.0 |
 | [sglang-omni-mars](https://github.com/mzyuan-metax/sglang-omni-mars) | 0.3.0 | Multistage omni / speech / TTS serving runtime for SGLang |
 | [vllm-omni-mars](https://github.com/mzyuan-metax/vllm-omni-mars) | 0.35.0 | Multimodal / omni serving extension for vLLM<br>Supported versions: 0.35.0, 0.34.0, 0.32.0, 0.30.0 |
@@ -89,6 +95,7 @@ Attention algorithms, linear and sparse attention, and sequence models.
 
 | Framework | Version | Introduction |
 |---|---|---|
+| [flash-attn-4-mars](https://github.com/mzyuan-metax/flash-attn-4-mars) | 0.2.0 | Standalone FlashAttention-4 kernel implementation with built-in codegen<br>Supported versions: 0.2.0, 0.1.0 |
 | [flash-attention-mars](https://github.com/mzyuan-metax/flash-attention-mars) | 2.8.3-optimized | Fast exact attention with 4 independently packaged sub-libraries<br>Supported versions: 2.8.3-optimized, 2.6.3, 2.6.3-optimized |
 | [qwen-sparse-attn-mars](https://github.com/mzyuan-metax/qwen-sparse-attn-mars) | 1.0.1 | Sparse paged GQA attention with split-K selection |
 | [flash-kda-mars](https://github.com/mzyuan-metax/flash-kda-mars) | 0.0.1 | KDA fused recurrent attention operator |
@@ -96,7 +103,6 @@ Attention algorithms, linear and sparse attention, and sequence models.
 | [flash-prefill-mars](https://github.com/mzyuan-metax/flash-prefill-mars) | 1.0.0 | Block-sparse prefill attention via hcTriton |
 | [causal-conv1d-mars](https://github.com/mzyuan-metax/causal-conv1d-mars) | 1.7.0 | Causal depthwise 1D convolution (CUDA extension via cu-bridge) |
 | [mamba-ssm-mars](https://github.com/mzyuan-metax/mamba-ssm-mars) | 2.2.4 | Selective scan state-space model kernels |
-| [flash-attn-4-mars](https://github.com/mzyuan-metax/flash-attn-4-mars) | 0.2.0 | Standalone FlashAttention-4 kernel implementation with built-in codegen<br>Supported versions: 0.2.0, 0.1.0 |
 | [flash-attn-3-mars](https://github.com/mzyuan-metax/flash-attn-3-mars) | 3.1.0 | FlashAttention-3 public API with native HCFLASH kernel binding<br>Supported versions: 3.1.0, 3.1.0-optimized, 3.0.0 |
 | [flash-mla-mars](https://github.com/mzyuan-metax/flash-mla-mars) | 1.0.1 | Multi-head latent attention with paged KV cache |
 | [block-sparse-attn-mars](https://github.com/mzyuan-metax/block-sparse-attn-mars) | 0.0.2 | Block-sparse attention with deep kernel rewrites |
@@ -112,8 +118,8 @@ General GPU operators, quantization, fusion, and communication libraries.
 
 | Framework | Version | Introduction |
 |---|---|---|
-| [flashinfer-mars](https://github.com/mzyuan-metax/flashinfer-mars) | 0.2.6 | LLM inference kernel library |
 | [fast-hadamard-transform-mars](https://github.com/mzyuan-metax/fast-hadamard-transform-mars) | 1.1.0 | Fast Hadamard transform CUDA extension |
+| [flashinfer-mars](https://github.com/mzyuan-metax/flashinfer-mars) | 0.2.6 | LLM inference kernel library |
 | [deepinfer-mars](https://github.com/mzyuan-metax/deepinfer-mars) | main | TileLang kernel set and DeepSelect TopK operator |
 | [hcoplib](https://github.com/mzyuan-metax/hcoplib) | 0.4.18 | Precompiled inference operator library for serving stacks<br>Supported versions: 0.4.18, 0.4.17 |
 | [bitsandbytes-mars](https://github.com/mzyuan-metax/bitsandbytes-mars) | 0.45.2 | k-bit quantization, LLM.int8, NF4 / FP4 data types |
