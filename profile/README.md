@@ -45,9 +45,9 @@ Online serving for LLM, VLM, and Omni workloads.
 
 | Framework | Version | Introduction |
 |---|---|---|
+| [sglang-mars](https://github.com/mzyuan-metax/sglang-mars) | 1.0.0.1 | Fast structured-generation LLM serving framework<br>Supported versions: 1.0.0.1, 1.0.0, 0.5.23.1, 0.5.23, 0.5.21, 0.5.14, archive/main-pre-upshift-3339957f2d |
 | [vLLM-mars](https://github.com/mzyuan-metax/vLLM-mars) | 0.36.0 | High-throughput LLM serving engine<br>Supported versions: 0.36.0, 0.35.0, 0.34.0, 0.32.0, 0.30.0, archive/main-pre-upshift-862f003 |
 | [vllm-omni-mars](https://github.com/mzyuan-metax/vllm-omni-mars) | 0.35.0 | Multimodal / omni serving extension for vLLM<br>Supported versions: 0.35.0, 0.34.0, 0.32.0, 0.30.0 |
-| [sglang-mars](https://github.com/mzyuan-metax/sglang-mars) | 1.0.0.1 | Fast structured-generation LLM serving framework<br>Supported versions: 1.0.0.1, 1.0.0, 0.5.23.1, 0.5.23, 0.5.21, 0.5.14 |
 | [sglang-omni-mars](https://github.com/mzyuan-metax/sglang-omni-mars) | 0.3.0 | Multistage omni / speech / TTS serving runtime for SGLang |
 
 ### 3.2 Local & Specialized Inference
@@ -78,9 +78,9 @@ General-purpose deep learning frameworks.
 
 | Framework | Version | Introduction |
 |---|---|---|
+| [pytorch-mars](https://github.com/mzyuan-metax/pytorch-mars) | 2.15.0 | Core PyTorch framework adaptation<br>Supported versions: 2.15.0, 2.14.0, 2.13.1, 2.13.0, 2.10.0, 2.8.0, 2.6.0, 2.4.0, 2.0.0 |
 | [torchcodec-mars](https://github.com/mzyuan-metax/torchcodec-mars) | 0.6.0 | Video and audio decoding bindings |
 | [torchvision-mars](https://github.com/mzyuan-metax/torchvision-mars) | 0.25.0 | Vision datasets, transforms and model zoo |
-| [pytorch-mars](https://github.com/mzyuan-metax/pytorch-mars) | 2.15.0 | Core PyTorch framework adaptation<br>Supported versions: 2.15.0, 2.14.0, 2.13.1, 2.13.0, 2.10.0, 2.8.0, 2.6.0, 2.4.0, 2.0.0 |
 | [torchaudio-mars](https://github.com/mzyuan-metax/torchaudio-mars) | 2.4.1 | Audio I/O and audio processing operations |
 
 ### 3.5 Attention & Sequence Models
@@ -144,6 +144,7 @@ Compiler backends, kernel DSLs, memory management, and KV cache.
 | [lmcache-mars](https://github.com/mzyuan-metax/lmcache-mars) | 0.5.4 | LLM inference KV cache management layer |
 | [mooncake-mars](https://github.com/mzyuan-metax/mooncake-mars) | 0.3.12 | KVCache disaggregation transfer engine |
 | [rmm-mars](https://github.com/mzyuan-metax/rmm-mars) | 26.12.00 | GPU memory management with platform shim layer |
+| [mars-hctlass-dsl](https://github.com/mzyuan-metax/mars-hctlass-dsl) | 0.3.0 | CuTeDSL-style kernel DSL for the Mars HTHPCC stack, with FlashAttention-4 API subpackage<br>Supported versions: 0.3.0, 0.2.0, 0.1.0 |
 | [flagtree-mars](https://github.com/mzyuan-metax/flagtree-mars) | 0.5.0 | FlagTree Triton compiler with mars codegen backend |
 
 ### 3.8 Benchmarks
