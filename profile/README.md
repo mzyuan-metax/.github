@@ -199,4 +199,4 @@ AI for Science, graph learning, and genomics.
 The code in this organization is adapted from upstream open-source projects for research
 and testing only. Users shall bear all risks including system exceptions, GPU hardware
 damage, data loss, etc. The maintainers are not liable for any damages. By using this
-code, you agree to this disclaimer. Contact: labelnet@foxmail.com.
+code, you agree to this disclaimer.
