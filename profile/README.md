@@ -1,4 +1,6 @@
 
+
+> 中文版本：[README_CN.md](README_CN.md)
 # Mars HTHPCC Adaptation <sub><em>by mzyuan</em></sub>
 
 > Open-source adaptation and performance optimization of AI frameworks,
