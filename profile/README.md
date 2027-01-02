@@ -79,10 +79,10 @@ General-purpose deep learning frameworks.
 
 | Framework | Version | Introduction |
 |---|---|---|
+| [pytorch-mars](https://github.com/mzyuan-metax/pytorch-mars) | 2.15.0 | Core PyTorch framework adaptation |
 | [torchcodec-mars](https://github.com/mzyuan-metax/torchcodec-mars) | 0.6.0 | Video and audio decoding bindings |
 | [torchaudio-mars](https://github.com/mzyuan-metax/torchaudio-mars) | 2.4.1 | Audio I/O and audio processing operations |
 | [torchvision-mars](https://github.com/mzyuan-metax/torchvision-mars) | 0.25.0 | Vision datasets, transforms and model zoo |
-| [pytorch-mars](https://github.com/mzyuan-metax/pytorch-mars) | 2.15.0 | Core PyTorch framework adaptation |
 
 ### 3.5 Attention & Sequence Models
 
